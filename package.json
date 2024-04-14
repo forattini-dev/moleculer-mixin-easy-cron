@@ -3,17 +3,26 @@
   "version": "1.0.2",
   "description": "",
   "main": "index.js",
+  "type": "module",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/forattini-dev/moleculer-mixin-easy-cron.git"
   },
   "author": "",
-  "license": "ISC",
+  "license": "UNLICENSED",
   "bugs": {
     "url": "https://github.com/forattini-dev/moleculer-mixin-easy-cron/issues"
   },
   "homepage": "https://github.com/forattini-dev/moleculer-mixin-easy-cron#readme",
   "dependencies": {
-    "cron": "^2.2.0"
+    "cron": "^3.1.7",
+    "lodash-es": "^4.17.21"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "moleculer": "^0.14.33"
+  },
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
   }
 }
